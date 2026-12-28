@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 3: Journey Planner in JavaScript</title>
+  <meta name="description" content="Plan a fictional Nadipaar ferry journey using the synthetic timetable.">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="./">Nadipaar Ferries <small>(fictional)</small></a></header>
+  <main id="main" class="wrap">
+    <h1>Task 3: Journey Planner in JavaScript</h1>
+    <p class="lead">Plan a journey between Nadipaar's fictional jetties. Timetable dates: 1 January–31 March 2027 (Indian Standard Time).</p>
+    <form id="search" class="search" novalidate>
+      <div class="field"><label for="from">From</label><select id="from" name="from" required><option value="">Choose a jetty</option></select></div>
+      <button type="button" id="swap" class="swap">Swap</button>
+      <div class="field"><label for="to">To</label><select id="to" name="to" required><option value="">Choose a jetty</option></select></div>
+      <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" min="2027-01-01" max="2027-03-31" required></div>
+      <div class="field"><label for="time">Leave at or after</label><input id="time" name="time" type="time" required></div>
+      <button type="submit" class="primary">Show boats</button>
+    </form>
+    <div class="copy-row"><button type="button" id="copy-link">Copy link</button><span id="copy-status" role="status" aria-live="polite"></span></div>
+    <p id="copy-fallback" class="fallback"></p>
+    <section id="results" class="results" aria-live="polite" aria-atomic="true"></section>
+  </main>
+  <footer class="site-footer wrap"><p>Nadipaar Ferry Co-operative, jetties, routes and timetable are fictional. All data is synthetic and must not be used for real travel.</p></footer>
+</body>
+</html>
